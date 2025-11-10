@@ -1,8 +1,9 @@
+import Aboutdetails from '@/components/Aboutdetails'
 import React from 'react'
 
 const about = () => {
   return (
-    <div>this is about page</div>
+    <Aboutdetails/>
   )
 }
 

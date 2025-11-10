@@ -5,7 +5,7 @@ import Footer from "../components/Footer";
   return (
     <>
       <Header />
-      <main style={{ padding: "20px" }}>
+      <main>
         <Component {...pageProps} />
       </main>
       <Footer />
